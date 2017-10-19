@@ -6,4 +6,4 @@ Sam - combat mechanics
 
 Jonathan - World map, islands  
 
-Austin - map generation
+Austin - map generation, saving/loading & world state
