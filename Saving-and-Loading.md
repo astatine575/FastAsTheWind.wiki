@@ -1,4 +1,4 @@
-**Overview  **
+**Overview**
      The feature of saving and loading will allow users to save their progress and continue their game at another time. Currently saving and loading is restricted to one file in order to restrict save state spamming or death resetting abuse. The saving is done by using the BinaryFormatter to save important information relative to the play session in binary as a .dat file. The way that the game is structured currently, all important information that needs to be saved is accessible via our global variables which allows the information to span across multiple unity scenes. The save functionality is restricted to the world map, as well as loading is specific to the main menu, so if you want to load a save file you first have to exit the game back to the main menu, and you wont be allowed to save while visiting towns or in the middle of combat.  
 
 **Specifics of the Process**  
