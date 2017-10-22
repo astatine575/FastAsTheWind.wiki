@@ -1,10 +1,10 @@
 Dialogue in Fast as the Wind contains a line of text from the game (either action/setting description or NPC dialogue) followed by a set of dialogue options, each of which lead to either another set of dialogue options or end the dialogue. Each dialogue option has the potential to create in-game repercussions and/or rewards, represented by an integer (how to relate these integers to an action is explained in the Implementing Dialogue section below).
 # Format of Dialogue
-(In this page, an entire set of dialogue from beginning to end will be referred to as a dialogue script)
-The structure of a dialogue tree once placed into code is given by the classes in DialogueManager.cs (located in Assets/IslandVisitation/Scripts). 
-DialogueScript is the topmost class, and contains an array of type DialogueSet[], dialogueSets. 
-A DialogueSet contains a string, which is the game's dialogue and/or description, and an array of type DAChoice[], choiceSets. 
-A DAChoice is an option for the player character's dialogue or action, and contains a string for the text of the option, an int referencing the DialogueSet the choice should lead to, and an int for the choice's repercussions.
+(In this page, an entire set of dialogue from beginning to end will be referred to as a dialogue script)  
+The structure of a dialogue tree once placed into code is given by the classes in DialogueManager.cs (located in Assets/IslandVisitation/Scripts).  
+DialogueScript is the topmost class, and contains an array of type DialogueSet[], dialogueSets.  
+A DialogueSet contains a string, which is the game's dialogue and/or description, and an array of type DAChoice[], choiceSets.  
+A DAChoice is an option for the player character's dialogue or action, and contains a string for the text of the option, an int referencing the DialogueSet the choice should lead to, and an int for the choice's repercussions.  
 # Creating Dialogue
 All dialogue scripts are created by reading .txt files created in a specific format. To see how to write a .txt file for a dialogue tree, see the DialogueTextFiles folder's DialogueScriptOutline.txt file. Note: dialogue options that end the dialogue will provide a number equal to the number of DialogueSets.
 # Implementing Dialogue
