@@ -8,7 +8,7 @@ No properties beyond those given by default by Unity. Set as child to PlayerShip
 A trigger circle collider that triggers a fade-out text alert upon approaching an island the player has not yet approached. Contains script DiscoverRadius.cs that handles this case.
 ## Child: VisitingRadius
 A circle collider of radius smaller than DiscoverRadius. Contains script VisitingRadius.cs, which upon entering an island's collider will allow PlayerController.cs to transition to the IslandVisitation scene and update the global variable PlayerStatus.VisitingIsland to the specific island object.
-#Canvas
+# Canvas
 ## Children: UI Text Elements
 (All are handled by PlayerController.cs, attached to object PlayerShip)
 IslandID: Displays the name of the island the player is currently nearby (is blank if there is no nearby island), handled by PlayerController.cs.
