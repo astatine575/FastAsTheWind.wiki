@@ -1,4 +1,4 @@
-#Rules for on Boarding Help
+# Rules for on Boarding Help
 When going to add code to our repository, first complete the following set up and follow the rules strictly for contributing code:
 * First decide which task you'd like to help with, each on boarding task is tagged as a help wanted issue and each help wanted issue has a corresponding branch that should be your working directory. When working on the task of this branch, branch off and merge as many of your own branches from this branch as you like, but be sure that when you're done on the add on feature, create your merge request from the original task branch.
 * First pull all changes from develop into your working branch(if any) and then clone the repo with your branch to begin working on the task.
