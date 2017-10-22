@@ -1,5 +1,5 @@
-### Creating a Quest
+# Creating a Quest
 The player's progression through each quest is stored in the Globals folder's QuestsStatus.cs script, as a static integer value. Each of these integers should be set to -1 at the start of a new game, and then be set to 0 when the player takes the first step into activating the quest. 100 indicates a completed quest, while negative numbers below -1 indicate irreparable failure of the quest. The particulars of the quest must be programmed into the various parts of the game that the programmer wishes to be involved in the quest, which will check the quest progression in order to take the appropriate actions.
-### Currently Existing Quests
+# Currently Existing Quests
 ## The Smith's Daughter
 Triggered in Valencia's tavern by gathering rumors. After gathering rumors, the player will then have the option to visit the "Blackwardsmith", which will trigger a dialogue sequence with the character Aldrenn. If the player does not leave or threaten Aldrenn, they will then be able to ask about the ship "Relentless" in the island Palmaar's tavern, leading to the ability to visit "Aunt Melna's" on that island. Aunt Melna's will trigger another dialogue sequence that leads to the end of the quest. Currently this quest gives no rewards.
