@@ -37,3 +37,6 @@ Contains a button BackButton, which will return to the StatMenuInventory panel.
 Contains a button Drop, which is currently set active until it can be implemented.
 ## Child: SaveMenu
 SaveMenu is not connected to the other panels; it is accessed by pressing exit on the keyboard, and allows the user to save the game or close the menu.
+
+# Islands
+Group of all island objects, each of which has the script IslandAttributes.cs, or a script containing a child class of IslandAttributes. The IslandAttributes scripts determine many attributes of the IslandVisitation (explained in detail in Island Visitation wiki page)
